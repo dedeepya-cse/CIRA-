@@ -142,7 +142,7 @@ Learning      Models      Analysis        (Unified Risk Score)
 
 **All Platforms:**
 ```bash
-git clone https://github.com/dedeepya-cse/CIRA-.git
+git clone https://github.com/dedeepya-cse/CIRA-ML.git
 cd CIRA_ML-main
 ```
 
